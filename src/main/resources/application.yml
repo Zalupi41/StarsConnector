@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:connectiondb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  h2:
+    console:
+      enabled: true
+
+freekassa:
+  base-url: https://api.fk.life/v1
+  shop-id: 777          # TODO: заменить на ID магазина
+  api-key: change-me    # TODO: заменить на API ключ
+  merchant-id: 777      # TODO: заменить на MERCHANT_ID для SCI
+  secret-word-1: secret # TODO: Секретное слово 1 (подпись формы)
+  secret-word-2: secret2 # TODO: Секретное слово 2 (подпись уведомления)
+  notification-url: https://your-domain.com/api/freekassa/notify
+
